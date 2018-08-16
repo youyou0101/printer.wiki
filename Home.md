@@ -1,1 +1,1 @@
-C:/Users/Administrator/Desktop/lADPBbCc1rWFYmrNC9DND8A_4032_3024.jpg_620x10000q90g.jpg
+android ESC/POS 蓝牙打印
